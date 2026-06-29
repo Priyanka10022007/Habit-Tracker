@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Habit Tracker</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">My Habits</string>
+    <string name="second_fragment_label">Add New Habit</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="habit_name_hint">Habit Name</string>
+    <string name="description_hint">Description</string>
+    <string name="target_count_hint">Target Count</string>
+    <string name="save_habit">Save Habit</string>
+    <string name="done">Done</string>
+    <string name="delete">Delete</string>
+</resources>
